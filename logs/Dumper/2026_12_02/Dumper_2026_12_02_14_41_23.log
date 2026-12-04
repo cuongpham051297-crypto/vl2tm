@@ -1,0 +1,4 @@
+20261202-144123<DEBUG:000025F8>: KGLOG_PROCESS_ERROR(m_hModule) at line 24 in DebugHelp::Init
+20261202-144123<DEBUG:000025F8>: KGLOG_PROCESS_SUCCESS(!nSendActiveMachineFlag && !nSendExceptionNotCapture) at line 215 in Dumper::ProcessActiveMachineAndExceptionNotCapture
+20261202-144123<DEBUG:000025F8>: Dumper Init:Success
+20261202-144134<DEBUG:000025F8>: Dumper Unit

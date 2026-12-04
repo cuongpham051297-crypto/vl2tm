@@ -1,0 +1,6 @@
+20261202-135755<DEBUG:00001B84>: cmd	-b -a -f "D:\Jx2TMT_Ver2.0\Vl2ThienMonTran\minidump\b7e089ce-60a9-42a4-9c55-5b89f567cb92.xml" -r "D:\Jx2TMT_Ver2.0\Vl2ThienMonTran\so2game.exe"
+20261202-135755<DEBUG:00001B84>: KGLOG_CHECK_ERROR(nRetCode) at line 119 in Product::LoadProduct
+20261202-135755<DEBUG:00001B84>: KGLOG_CHECK_ERROR(nRetCode) at line 122 in Product::LoadProduct
+20261202-135755<DEBUG:00001B84>: KGLOG_CHECK_ERROR(nRetCode) at line 103 in Collection::Init
+20261202-135755<DEBUG:00001B84>: KGLOG_CHECK_ERROR(nRetCode) at line 106 in Collection::Init
+20261202-135756<DEBUG:00001B84>: KGLOG_PROCESS_SUCCESS(!DumpReportConfig.IsSendDump()) at line 56 in WinMain

@@ -1,0 +1,4 @@
+20261204-154419<DEBUG:0000139C>: KGLOG_PROCESS_ERROR(m_hModule) at line 24 in DebugHelp::Init
+20261204-154419<DEBUG:0000139C>: KGLOG_PROCESS_SUCCESS(!nSendActiveMachineFlag && !nSendExceptionNotCapture) at line 215 in Dumper::ProcessActiveMachineAndExceptionNotCapture
+20261204-154419<DEBUG:0000139C>: Dumper Init:Success
+20261204-154444<DEBUG:0000139C>: Dumper Unit

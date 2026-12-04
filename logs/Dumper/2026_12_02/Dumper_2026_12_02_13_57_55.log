@@ -1,0 +1,4 @@
+20261202-135755<DEBUG:00002788>: KGLOG_PROCESS_ERROR(m_hModule) at line 24 in DebugHelp::Init
+20261202-135755<DEBUG:00002788>: ActiveMachineAndExceptionNotCapture	D:\Jx2TMT_Ver2.0\Vl2ThienMonTran\minidump\b7e089ce-60a9-42a4-9c55-5b89f567cb92.xml 
+20261202-135755<DEBUG:00002788>: Dumper Init:Success
+20261202-135758<DEBUG:00002788>: Dumper Unit
